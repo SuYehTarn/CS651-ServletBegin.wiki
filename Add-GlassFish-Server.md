@@ -1,3 +1,14 @@
+## Requirements
+
+### [Java SE Development Kit 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
+
+Install Java SDK 8 and remember the installation path.
+
+### [GlassFish](https://javaee.github.io/glassfish/download)
+
+Unpack and place the GlassFish folder at proper path for later reference.
+
+## Steps
 
 Select `Eclipse->Preference`.
 ![](https://github.com/SuYehTarn/CS651-ServletBegin/blob/main/add_glassfish_to_eclipse/01.png)
@@ -14,7 +25,7 @@ Click on the button for **GlassFish location**.
 Select the root of GlassFish.
 ![](https://github.com/SuYehTarn/CS651-ServletBegin/blob/main/add_glassfish_to_eclipse/05.png)
 
-Set Java location according to the local environment.
+Set Java SDK location according to the local environment.
 ![](https://github.com/SuYehTarn/CS651-ServletBegin/blob/main/add_glassfish_to_eclipse/06.png)
 
 Click **Apply and Close**.
