@@ -1,5 +1,15 @@
 ## Requirements
 
+### Eclipse JEE 2020-12
+
+You can also try on the newer version.
+
+### [Eclipse GlassFish Tools](https://projects.eclipse.org/projects/webtools.glassfish-tools/downloads)
+
+Install the package in Eclipse IDE. Select **Help -> Install New Software ... -> Add** and enter **https://projects.eclipse.org/projects/webtools.glassfish-tools/downloads**.
+
+Remember to meet the prerequisites listed in the downloads page first.
+
 ### [Java SE Development Kit 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 
 Install Java SDK 8 and remember the installation path.
